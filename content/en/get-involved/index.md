@@ -16,20 +16,23 @@ Only the core team is looking into the e-mails though and it might happen that s
 
 
 ## I’m throwing Swing Dance parties, a concert or want to offer classes or a workshop.
-Awesome! 🚀🙌🤩 There is different things we can do:
+Awesome! 🚀🙌🤩 There are different things we can do:
 
-* It's single **social** event or dedicated series: We add it to the calendar. Voilà.
+* It's single **social dance event** or dedicated series: We add it to the calendar. Voilà.
 * Multiple **socials**, lots of changes: You get editor access to the calendar.
 * You have a schedule with **classes**: Bring your own calendar and we include it or you get a dedicated one from us that you can edit.
 
 In any case we're happy to hear what you're up to! Just send us all needed information and off we go! Important would be:
-* name of the event
-* date und times (beginning and important!: **end or duration** (or we just write anything))
+* **name** of the event
+* **date & times** (beginning and important!: **end or duration** (or we just write anything between 2-3 hours))
 * frequencies (if applicable, every 2 weeks, 1st Sunday ...)
-* description text (please: rather compact if possible!)
-* links, Facebook-events, fees, prices ...
+* **description** text (please: rather compact if possible!)
+* information regarding the **dance floor**? Anything special? Uneven? Very little space? Dull or very slippery surface?
+* **links**, Facebook-events, **entry fees**, prices ...
 
-Please **don't send pictures**! At the moment we have no use for these. That may be available in a future version of the page ;]
+Things we **can't** do:
+* **Pictures** - Please **don't send pictures**! At the moment we have no use for these. That may be available in a future version of the page ;]
+* **Non-swing-music** - The swing dance scene is about [this very music](https://en.wikipedia.org/wiki/Swing_music). "If it ain't got that swing ..." - Please don't take offense! If we cannot dance swing to it (Lindy, Charleston, Balboa, Shag, Blues ... ) we must thankfully decline.
 
 
 ## This site is missing content!
