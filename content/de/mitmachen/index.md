@@ -18,19 +18,22 @@ Die E-Mails liest nur das Kern-Team, da kanns aber sein, dass was vom Spam-Filte
 ## Ich schmeiße eine Swingtanz-Party, organisiere ein Konzert, will Kurse oder einen Workshop anbieten.
 Mega! 🚀🙌🤩 Da gibt's ein paar Sachen die wir tun können:
 
-* Es ist eine einzelne **Social** Veranstaltung: Wir tragens gern ein. Voilà.
+* Es ist eine einzelne **Social-Swing-Tanz-Veranstaltung**: Wir tragens gern ein. Voilà.
 * Mehrere **Socials**, Viele Änderungen: Du kriegst Zugang zum Kalender.
 * Du hast einen Zeitplan mit **Unterrichts**terminen: Bring deinen Kalender und wir fügen ihn ein oder du bekommst einen von uns den du editieren kannst.
 
 Wie auch immer: Wir sind gespannt zu lesen was du hast! Schreib uns!
 alle nötigen Infos und los geht's! Wichtig wären zB:
-* Name der Veranstaltung
-* Datum und Uhrzeiten (Anfang und wichtig!: **Ende oder Dauer** (sonst schreiben wir irgendwas))
+* **Name** der Veranstaltung
+* **Datum** und **Uhrzeiten** (Anfang und wichtig!: **Ende oder Dauer** (sonst schreiben wir irgendwas zwischen 2-3 Stunden))
 * gegebenenfalls Häufigkeiten (alle 2 Wochen, 1. Sonntag ...)
-* Beschreibungstext (möglichst kompakt bitte!)
-* Links, Facebook-Events, Eintrittspreise, Kosten ...
+* **Beschreibungstext** (möglichst kompakt bitte!)
+* Informationen zum **Tanzboden**? Irgendwelche Besonderheiten? Uneben? Wenig Platz? Stumpfer oder sehr glatter Boden?
+* **Links**, Facebook-Events, **Eintrittspreise**, Kosten ...
 
-Bitte schick uns **keine Bilder**! Momentan können wir damit nix anfangen. Das gibts vielleicht in einer zukünftigen Version der Seite ;]
+Was wir **nicht** tun können:
+* **Bilder** - Bitte schick uns **keine Bilder**! Momentan können wir damit nix anfangen. Das gibts vielleicht in einer zukünftigen Version der Seite ;]
+* **Keine Swing-Music** - In der Swing-Tanz-Szene geht's um [ebendiese Musik](https://de.wikipedia.org/wiki/Swing_(Musikrichtung)). "If it ain't got that swing ... " - Bitte nicht übel nehmen! Wenn dazu nicht Swing getanzt werden kann (Lindy, Charleston, Balboa, Shag, Blues ... ) müssen wir dankend ablehnen.
 
 
 ## Hier fehlt Inhalt!

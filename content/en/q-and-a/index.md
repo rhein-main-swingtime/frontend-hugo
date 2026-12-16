@@ -12,7 +12,7 @@ description: Frequent questions and answers
 {{<togglebox hl="How much dancing do I have to know, to go to a social?">}}
 Wether you can attend a social does not depend on how good of a dancer you are. It just depends on your mood and if you feel like attending a social! Seriously, it's that easy!
 
-Generally socials are open to anybody. Frequently there is also a so called "Taster", meaning a short introduction to a few common moves. This is usually presented by a member of the dance community. These new moves you can then try ot on the dancefloor directly!
+Generally socials are open to anybody. Frequently there is also a so called "Taster", meaning a short introduction to a few common moves. This is usually presented by a member of the dance community. These new moves you can then try ot on the dance floor directly!
 {{</togglebox>}}
 
 {{<togglebox hl="Does everybody wear vintage clothing?">}}
