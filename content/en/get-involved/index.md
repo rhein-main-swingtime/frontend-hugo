@@ -24,7 +24,7 @@ Awesome! 🚀🙌🤩 There are different things we can do:
 
 In any case we're happy to hear what you're up to! Just send us all needed information and off we go! Important would be:
 * **name** of the event
-* **date & times** (beginning and important!: **end or duration** (or we just write anything between 2-3 hours))
+* **date & times** (beginning and important!: **end or duration** (Calendar events require that. Or we guesstimate something between 2-3 hours))
 * frequencies (if applicable, every 2 weeks, 1st Sunday ...)
 * **description** text (please: rather compact if possible!)
 * information regarding the **dance floor**? Anything special? Uneven? Very little space? Dull or very slippery surface?

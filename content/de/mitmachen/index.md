@@ -18,14 +18,14 @@ Die E-Mails liest nur das Kern-Team, da kanns aber sein, dass was vom Spam-Filte
 ## Ich schmeiße eine Swingtanz-Party, organisiere ein Konzert, will Kurse oder einen Workshop anbieten.
 Mega! 🚀🙌🤩 Da gibt's ein paar Sachen die wir tun können:
 
-* Es ist eine einzelne **Social-Swing-Tanz-Veranstaltung**: Wir tragens gern ein. Voilà.
+* Es ist eine einzelne **Social-Swing-Tanz-Veranstaltung**: Wir tragens gern in den Kalender ein. Voilà.
 * Mehrere **Socials**, Viele Änderungen: Du kriegst Zugang zum Kalender.
 * Du hast einen Zeitplan mit **Unterrichts**terminen: Bring deinen Kalender und wir fügen ihn ein oder du bekommst einen von uns den du editieren kannst.
 
 Wie auch immer: Wir sind gespannt zu lesen was du hast! Schreib uns!
 alle nötigen Infos und los geht's! Wichtig wären zB:
 * **Name** der Veranstaltung
-* **Datum** und **Uhrzeiten** (Anfang und wichtig!: **Ende oder Dauer** (sonst schreiben wir irgendwas zwischen 2-3 Stunden))
+* **Datum** und **Uhrzeiten** (Anfang und wichtig!: **Ende oder Dauer** (Kalendereintrag geht nicht ohne. Sonst schätzen wir irgendwas zwischen 2-3 Stunden))
 * gegebenenfalls Häufigkeiten (alle 2 Wochen, 1. Sonntag ...)
 * **Beschreibungstext** (möglichst kompakt bitte!)
 * Informationen zum **Tanzboden**? Irgendwelche Besonderheiten? Uneben? Wenig Platz? Stumpfer oder sehr glatter Boden?
